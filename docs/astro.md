@@ -1,6 +1,6 @@
 # 从 blog-style 创建博客并连接编辑器
 
-编辑器仅支持从 [blog-style](https://github.com/Minyaako/blog-style) 创建的博客。博客仓库保存内容并生成站点，[blog-editor](https://github.com/Minyaako/blog-editor) 负责编辑内容并提交到博客仓库。
+编辑器目前仅支持从 [blog-style](https://github.com/Minyaako/blog-style) 创建的博客，主要是为了适配很多独有功能，虽然其实应该也能直接兼容astro风格的博客但没有特意做兼容。博客仓库保存内容并生成站点，[blog-editor](https://github.com/Minyaako/blog-editor) 负责编辑内容并提交到博客仓库。
 
 ## 创建博客仓库
 
