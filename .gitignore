@@ -1,0 +1,14 @@
+node_modules/
+dist/
+artifacts/
+.env*
+!.env.example
+*.log
+*.pem
+*.key
+*.pfx
+.DS_Store
+.vscode/
+.idea/
+playwright-report/
+test-results/

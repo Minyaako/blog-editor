@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "publisherVersion": "0.2.0",
+  "assets": [
+    {
+      "id": "stone-bridge",
+      "file": "media/assets/stone-bridge.webp",
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "contentType": "image/webp",
+      "width": 1200,
+      "height": 800,
+      "url": "https://media.example.invalid/blog/01/0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef.webp",
+      "sourceRef": "shared://minyako/blog/walks/stone-bridge.jpg",
+      "rights": "编辑部授权使用"
+    }
+  ]
+}

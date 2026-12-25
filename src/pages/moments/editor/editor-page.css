@@ -1,0 +1,448 @@
+@import '../../content-editor.css';
+
+.moment-editor-root,
+.moment-editor-workbench,
+.moment-editor-workbench > *,
+.moment-editor-workbench__layout,
+.moment-editor-workbench__panel,
+.moment-editor-workbench__attachments,
+.moment-editor-workbench__attachment-grid,
+.moment-attachment-card,
+.moment-gallery-drawer,
+.moment-gallery-drawer__item,
+.moment-gallery-drawer__item-content {
+  min-width: 0;
+}
+
+.moment-editor-workbench__hero {
+  align-items: end;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, auto);
+}
+
+.moment-editor-workbench__remote-state {
+  display: grid;
+  gap: .35rem;
+  justify-items: end;
+  text-align: right;
+}
+
+.moment-editor-workbench__status,
+.moment-editor-workbench__remote-note,
+.moment-editor-workbench__hint,
+.moment-editor-workbench__resource-status {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.moment-editor-workbench__remote-note {
+  max-width: 42rem;
+}
+
+.moment-editor-workbench__alert,
+.moment-gallery-drawer__alert,
+.moment-attachment-card__alert {
+  background: var(--status-error-background);
+  border: 1px solid var(--status-error-border);
+  border-radius: var(--radius-control);
+  color: var(--status-error-text);
+  margin: 0;
+  padding: .75rem .9rem;
+}
+
+.moment-editor-workbench__track {
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.moment-editor-workbench__track li {
+  background: color-mix(in srgb, var(--surface-raised) 92%, var(--accent) 8%);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: .6rem .75rem;
+  text-align: center;
+}
+
+.moment-editor-workbench__track li[data-active='true'] {
+  background: color-mix(in srgb, var(--surface-raised) 72%, var(--accent) 28%);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.moment-editor-workbench__decision,
+.moment-editor-workbench__attachments {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+  padding: 1rem;
+}
+
+.moment-editor-workbench__decision,
+.moment-editor-workbench__decision-actions,
+.moment-editor-workbench__selector-bar,
+.moment-editor-workbench__selected-list,
+.moment-editor-workbench__checks,
+.moment-editor-workbench__tabs,
+.moment-editor-workbench__dialog-head,
+.moment-editor-workbench__dialog-actions,
+.moment-editor-workbench__attachments-heading,
+.moment-attachment-card__heading,
+.moment-attachment-card__actions,
+.moment-gallery-drawer__header,
+.moment-gallery-drawer__item-heading,
+.moment-gallery-drawer__item-actions,
+.moment-gallery-drawer__footer {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+
+.moment-editor-workbench__decision,
+.moment-editor-workbench__selector,
+.moment-editor-workbench__validation,
+.moment-editor-workbench__attachments,
+.moment-attachment-card,
+.moment-gallery-drawer,
+.moment-gallery-drawer__view,
+.moment-gallery-drawer__media-view,
+.moment-gallery-drawer__list,
+.moment-gallery-drawer__item-content,
+.moment-gallery-drawer__fields {
+  display: grid;
+  gap: .75rem;
+}
+
+.moment-editor-workbench__decision-actions,
+.moment-editor-workbench__selector-bar,
+.moment-editor-workbench__dialog-actions,
+.moment-editor-workbench__attachments-heading,
+.moment-attachment-card__heading,
+.moment-gallery-drawer__item-heading,
+.moment-gallery-drawer__footer {
+  justify-content: space-between;
+}
+
+.moment-editor-workbench__bar {
+  position: sticky;
+  top: 1rem;
+  z-index: 2;
+}
+
+.moment-editor-workbench__publish {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: var(--on-accent) !important;
+}
+
+.moment-editor-workbench__layout {
+  align-items: start;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(18rem, 22rem) minmax(0, 1fr);
+}
+
+.moment-editor-workbench__panel > h3,
+.moment-editor-workbench__attachments h3,
+.moment-editor-workbench__attachments h4,
+.moment-attachment-card h4,
+.moment-gallery-drawer p {
+  margin: 0;
+}
+
+.moment-editor-workbench__panel--body,
+.moment-editor-workbench__panel--preview {
+  align-self: start;
+}
+
+.moment-editor-workbench__field--body textarea {
+  min-height: clamp(30rem, 62vh, 52rem);
+  resize: vertical;
+}
+
+.moment-editor-workbench__preview-region {
+  min-width: 0;
+}
+
+.moment-editor-workbench__preview {
+  overflow-wrap: anywhere;
+}
+
+.moment-editor-workbench__issues {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.moment-editor-workbench__pill {
+  background: color-mix(in srgb, var(--surface-raised) 80%, var(--accent) 20%);
+  border-radius: 999px;
+  overflow-wrap: anywhere;
+  padding: .35rem .7rem;
+}
+
+.moment-editor-workbench__attachment-grid {
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.moment-attachment-card {
+  background: color-mix(in srgb, var(--surface-raised) 94%, var(--accent) 6%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  padding: .8rem;
+}
+
+.moment-attachment-card__content {
+  min-height: 3.5rem;
+}
+
+.moment-attachment-card__empty,
+.moment-attachment-card__status {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.moment-attachment-card__track,
+.moment-attachment-card__gallery {
+  align-items: center;
+  display: grid;
+  gap: .7rem;
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+.moment-attachment-card__track img,
+.moment-attachment-card__cover-placeholder,
+.moment-attachment-card__thumbnails img,
+.moment-attachment-card__thumbnail-placeholder {
+  background: var(--canvas);
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  display: block;
+  height: 3.5rem;
+  object-fit: cover;
+  width: 3.5rem;
+}
+
+.moment-attachment-card__cover-placeholder,
+.moment-attachment-card__thumbnail-placeholder {
+  align-items: center;
+  color: var(--text-muted);
+  display: inline-flex;
+  font-weight: 750;
+  justify-content: center;
+}
+
+.moment-attachment-card__copy {
+  display: grid;
+  gap: .15rem;
+  min-width: 0;
+}
+
+.moment-attachment-card__copy :is(strong, span, code) {
+  overflow-wrap: anywhere;
+}
+
+.moment-attachment-card__copy span,
+.moment-attachment-card__copy code {
+  color: var(--text-muted);
+}
+
+.moment-attachment-card__thumbnails {
+  display: flex;
+}
+
+.moment-attachment-card__thumbnails > * + * {
+  margin-left: -.65rem;
+}
+
+.moment-attachment-card__quiet-action,
+.moment-editor-workbench__quiet-action,
+.moment-gallery-drawer button {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  color: inherit;
+  font: inherit;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: .6rem .9rem;
+}
+
+.moment-editor-workbench :is(
+  .moment-editor-workbench__mode,
+  .moment-editor-workbench__tab,
+  .moment-editor-workbench__toolbar button,
+  .moment-editor-workbench__selector-bar button,
+  .moment-editor-workbench__decision button,
+  .moment-editor-workbench__publish,
+  .moment-editor-workbench__dialog button
+) {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+}
+
+.moment-gallery-drawer__header {
+  align-items: start;
+  justify-content: space-between;
+}
+
+.moment-gallery-drawer__help {
+  color: var(--text-muted);
+  flex: 1 1 14rem;
+}
+
+.moment-gallery-drawer__item {
+  background: color-mix(in srgb, var(--surface-raised) 92%, var(--accent) 8%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  padding: .75rem;
+}
+
+.moment-gallery-drawer__item > img {
+  background: var(--canvas);
+  border-radius: var(--radius-control);
+  height: 4.5rem;
+  object-fit: cover;
+  width: 6rem;
+}
+
+.moment-gallery-drawer__fields label {
+  display: grid;
+  font-weight: 700;
+  gap: .3rem;
+}
+
+.moment-gallery-drawer__fields input {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  color: inherit;
+  font: inherit;
+  min-height: 2.75rem;
+  padding: .65rem .75rem;
+  width: 100%;
+}
+
+.moment-gallery-drawer__field-error {
+  color: var(--status-error-text);
+  font-size: .85rem;
+  font-weight: 500;
+  min-height: 1.25em;
+}
+
+.moment-gallery-drawer__empty {
+  color: var(--text-muted);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.moment-gallery-drawer [data-resource-primary] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.moment-editor-workbench :is(button, input, textarea, a):focus-visible,
+.moment-attachment-card button:focus-visible,
+.moment-gallery-drawer :is(button, input):focus-visible,
+.moment-editor-workbench__preview-region:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.moment-editor-workbench :is(button, input, textarea):disabled,
+.moment-attachment-card button:disabled,
+.moment-gallery-drawer :is(button, input):disabled {
+  cursor: not-allowed;
+  opacity: .62;
+}
+
+.moment-editor-workbench__dialog {
+  max-width: min(34rem, calc(100vw - 2rem));
+  padding: 1rem;
+}
+
+.moment-editor-workbench__dialog::backdrop {
+  background: var(--backdrop);
+}
+
+@media (min-width: 961px) {
+  .moment-editor-workbench__tabs {
+    display: none;
+  }
+
+  .moment-editor-workbench[data-view='split'] .moment-editor-workbench__layout {
+    grid-template-columns: minmax(16rem, 20rem) repeat(2, minmax(0, 1fr));
+  }
+
+  .moment-editor-workbench[data-view='preview'] .moment-editor-workbench__layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .moment-editor-workbench__hero {
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .moment-editor-workbench__remote-state {
+    justify-items: start;
+    text-align: left;
+  }
+
+  .moment-editor-workbench__layout,
+  .moment-editor-workbench__attachment-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .moment-editor-workbench__bar,
+  .moment-editor-workbench__actions,
+  .moment-editor-workbench__tabs,
+  .moment-attachment-card__actions,
+  .moment-gallery-drawer__footer {
+    align-items: stretch;
+  }
+
+  .moment-editor-workbench__actions,
+  .moment-editor-workbench__tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  .moment-editor-workbench__tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .moment-editor-workbench__actions button,
+  .moment-editor-workbench__tabs button {
+    min-width: 0;
+  }
+
+  .moment-gallery-drawer__item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moment-editor-workbench *,
+  .moment-editor-workbench *::before,
+  .moment-editor-workbench *::after,
+  .moment-gallery-drawer *,
+  .moment-gallery-drawer *::before,
+  .moment-gallery-drawer *::after {
+    animation-duration: 1ms;
+    scroll-behavior: auto;
+    transition-duration: 1ms;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "walks",
+  "label": "散步",
+  "aliases": ["步行", "Walking"],
+  "description": "步行路线和沿途见闻。"
+}

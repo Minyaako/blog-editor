@@ -1,0 +1,33 @@
+.dashboard { display: grid; gap: var(--space-6); }
+.dashboard__local-drafts { background: var(--surface); border: 1px solid var(--border); border-inline-start: .25rem solid var(--accent); border-radius: var(--radius-lg); padding: var(--space-6); min-width: 0; }
+.dashboard__local-drafts h3 { margin: 0; }
+.dashboard__local-drafts p, .dashboard__local-drafts time { color: var(--text-muted); }
+.dashboard__local-drafts ul { display: grid; gap: var(--space-3); list-style: none; padding: 0; }
+.dashboard__local-drafts li { border-top: 1px solid var(--border); display: grid; gap: var(--space-2); padding-top: var(--space-3); min-width: 0; }
+.dashboard__local-drafts a { color: var(--text); font-weight: 700; overflow-wrap: anywhere; }
+.dashboard__local-drafts button { background: transparent; border: 1px solid var(--border); border-radius: var(--radius-md); color: var(--accent); cursor: pointer; min-height: 2.75rem; padding: var(--space-2) var(--space-4); }
+.dashboard__welcome, .dashboard__recent, .dashboard__summary article, .dashboard__publishing { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: var(--space-6); }
+.dashboard__welcome { align-items: start; display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: space-between; }
+.dashboard__welcome h2, .dashboard__welcome p, .dashboard__summary h3, .dashboard__summary p { margin: 0; }
+.dashboard__welcome .eyebrow { color: var(--accent); font-weight: 700; margin-bottom: var(--space-2); }
+.dashboard__readonly { background: var(--status-warning-background); border-inline-start: .25rem solid var(--status-warning-border); color: var(--status-warning-text); max-width: 36rem; padding: var(--space-3); }
+.dashboard__quick-actions { display: grid; gap: var(--space-3); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dashboard__quick-actions a, .dashboard__publishing-actions a { align-items: center; background: var(--accent); border: 1px solid var(--accent); border-radius: var(--radius-md); color: var(--on-accent); display: inline-flex; font-weight: 700; justify-content: center; min-height: 2.75rem; padding: var(--space-3) var(--space-4); text-align: center; text-decoration: none; }
+.dashboard__summary { display: grid; gap: var(--space-3); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dashboard__summary p { color: var(--text-muted); margin-top: var(--space-2); overflow-wrap: anywhere; }
+.dashboard__publishing { display: grid; gap: var(--space-4); scroll-margin-top: var(--space-6); }
+.dashboard__publishing-heading { align-items: start; display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: space-between; }
+.dashboard__publishing-heading h3, .dashboard__publishing-heading p, .dashboard__publishing-grid h4, .dashboard__publishing-grid p { margin: 0; }
+.dashboard__publishing-heading > p, .dashboard__publishing-grid p { color: var(--text-muted); }
+.dashboard__publishing-grid { display: grid; gap: var(--space-3); grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.dashboard__publishing-grid article { border-inline-start: .2rem solid var(--border); min-width: 0; padding-inline-start: var(--space-3); }
+.dashboard__publishing-grid p { margin-top: var(--space-2); overflow-wrap: anywhere; }
+.dashboard__publishing-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.dashboard__publishing-actions a + a { background: transparent; color: var(--accent); }
+.dashboard__recent > div { align-items: center; display: flex; justify-content: space-between; }
+.dashboard__recent h3 { margin: 0; }
+.dashboard__recent ul { display: grid; gap: var(--space-3); list-style: none; margin: var(--space-4) 0 0; padding: 0; }
+.dashboard__recent li { border-top: 1px solid var(--border); display: grid; gap: var(--space-1); padding-top: var(--space-3); }
+.dashboard__recent li a { color: var(--text); font-weight: 700; }
+.dashboard__recent li p, .dashboard__recent li time, .dashboard__load-status { color: var(--text-muted); margin: 0; }
+@media (max-width: 48rem) { .dashboard__quick-actions, .dashboard__summary, .dashboard__publishing-grid { grid-template-columns: 1fr; } }

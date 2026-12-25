@@ -1,0 +1,24 @@
+.tag-library { display: grid; gap: 1rem; }
+.tag-library__intro, .tag-library__toolbar, .tag-card__heading, .tag-card__actions, .tag-editor__heading, .tag-editor__actions { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.tag-library__intro h2, .tag-card h3, .tag-editor h3 { margin: 0; }
+.tag-library__intro p { margin: .25rem 0 0; color: var(--text-muted); }
+.tag-library__editor-link { white-space: nowrap; }
+.tag-library__toolbar { padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); }
+.tag-library__toolbar label { display: grid; flex: 1; gap: .35rem; }
+.tag-library__toolbar input { width: 100%; }
+.tag-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; }
+.tag-card { display: grid; align-content: start; gap: .7rem; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); }
+.tag-card p { margin: 0; }
+.tag-card code { padding: .25rem .45rem; border-radius: .35rem; background: var(--surface-raised); color: var(--accent); }
+.tag-card__aliases, .tag-card__references { color: var(--text-muted); font-size: .9rem; }
+.tag-card__references { display: grid; gap: .3rem; }
+.tag-card__actions { justify-content: flex-start; margin-top: auto; }
+.tag-editor { width: min(34rem, calc(100vw - 2rem)); border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); color: var(--text); box-shadow: 0 1.5rem 4rem #0005; }
+.tag-editor::backdrop { background: var(--backdrop); }
+.tag-editor form, .tag-editor label { display: grid; gap: .5rem; }
+.tag-editor form { gap: 1rem; }
+.tag-editor input, .tag-editor textarea { width: 100%; }
+.tag-editor textarea { min-height: 7rem; resize: vertical; }
+.tag-editor__hint { margin: -.7rem 0 0; color: var(--text-muted); font-size: .82rem; }
+.tag-editor__actions { justify-content: flex-end; }
+@media (max-width: 640px) { .tag-library__intro, .tag-library__toolbar { align-items: stretch; flex-direction: column; } }

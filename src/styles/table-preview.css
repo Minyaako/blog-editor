@@ -1,0 +1,26 @@
+.editor-preview__table-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  margin-block: .75rem;
+}
+.editor-preview__table-scroll:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.editor-preview__table {
+  border-collapse: collapse;
+  inline-size: 100%;
+  text-align: start;
+}
+.editor-preview__table :is(th, td) {
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  padding: .5rem .75rem;
+  min-inline-size: 5rem;
+}
+.editor-preview__table th {
+  font-weight: 700;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+.editor-preview__table .editor-preview__cell--left { text-align: left; }
+.editor-preview__table .editor-preview__cell--center { text-align: center; }
+.editor-preview__table .editor-preview__cell--right { text-align: right; }

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "enabled": true,
+  "groups": [
+    { "id": "0", "label": "未列出", "listed": false, "order": 0 },
+    { "id": "1", "label": "散步", "listed": true, "order": 1 }
+  ],
+  "tracks": [
+    {
+      "id": "morning-walk",
+      "groupId": "1",
+      "title": "清晨漫步",
+      "artists": ["示例乐队"],
+      "duration": 120,
+      "audio": {
+        "url": "https://media.example.invalid/blog/music/audio/ab/abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789.mp3",
+        "contentType": "audio/mpeg",
+        "sha256": "abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789",
+        "bytes": 1920000
+      },
+      "lyrics": null
+    }
+  ]
+}

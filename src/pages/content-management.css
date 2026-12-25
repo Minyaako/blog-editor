@@ -1,0 +1,111 @@
+.content-management {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.content-management .eyebrow {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.content-management .primary-link {
+  background: var(--accent);
+  border-radius: var(--radius-control);
+  color: var(--on-accent);
+  padding: .7rem 1rem;
+  text-decoration: none;
+}
+
+.content-management :is(.article-management__intro, .moment-management__intro) {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.content-management :is(.article-management__intro h2, .moment-management__intro h2),
+.content-management :is(.article-management__intro p, .moment-management__intro p) {
+  margin: 0;
+}
+
+.content-management :is(.article-management__intro p, .moment-management__intro p),
+.content-management :is(.article-page-status, .moment-management__status),
+.content-management :is(.article-card__meta, .article-card__tags, .article-card time, .moment-card__meta, .moment-card__tags, .moment-card__excerpt) {
+  color: var(--text-muted);
+}
+
+.content-management :is(.article-filters, .moment-management__filters) {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  display: grid;
+  gap: .75rem;
+  padding: 1rem;
+}
+
+.content-management :is(.article-filters label, .moment-management__filters label) {
+  display: grid;
+  font-size: .85rem;
+  font-weight: 650;
+  gap: .35rem;
+}
+
+.content-management :is(.article-filters input, .article-filters select, .moment-management__filters input, .moment-management__filters select) {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  color: inherit;
+  font: inherit;
+  padding: .65rem;
+}
+
+.content-management :is(.article-list, .moment-list) {
+  display: grid;
+  gap: .8rem;
+}
+
+.content-management :is(.article-card, .moment-card) {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: .75rem;
+  padding: 1rem;
+}
+
+.content-management :is(.article-card h3, .article-card p, .moment-card h3, .moment-card p) {
+  margin: 0;
+}
+
+.content-management :is(.article-card__actions, .moment-card__actions) {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+
+.content-management :is(.article-card__actions a, .article-card__actions button, .moment-card__actions a, .moment-card__actions button) {
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  color: inherit;
+  font: inherit;
+  padding: .55rem .8rem;
+  text-decoration: none;
+}
+
+.content-management :is(.article-card__actions button, .moment-card__actions button) {
+  cursor: pointer;
+}
+
+.content-management :is(.article-card__actions button:disabled, .moment-card__actions button:disabled) {
+  cursor: not-allowed;
+  opacity: .55;
+}
+
+@media (max-width: 760px) {
+  .content-management :is(.article-management__intro, .moment-management__intro) { align-items: flex-start; flex-direction: column; }
+}

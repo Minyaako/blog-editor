@@ -1,0 +1,19 @@
+[data-moment-image-drop] {
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--space-3);
+}
+
+[data-moment-image-drop][data-drag-active='true'] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  outline: var(--focus-ring);
+}
+
+.moment-image-drop__feedback {
+  color: var(--text-muted);
+  font-size: .875rem;
+  line-height: 1.5;
+  margin: 0;
+  overflow-wrap: anywhere;
+}

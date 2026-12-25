@@ -1,0 +1,111 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+}
+
+.article-editor-workbench__preview {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.article-editor-workbench__preview :is(ul, ol) {
+  margin-block: 0;
+  padding-inline-start: 1.5rem;
+}
+
+.article-editor-workbench__preview blockquote {
+  margin: 0;
+  padding-inline-start: 1rem;
+  border-inline-start: 0.2rem solid color-mix(in srgb, currentColor 35%, transparent);
+  color: color-mix(in srgb, CanvasText 78%, Canvas);
+}
+
+.article-editor-workbench__preview hr {
+  inline-size: 100%;
+  margin-block: 0.5rem;
+  border: 0;
+  border-block-start: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+}
+
+.editor-preview__code,
+.editor-preview__source {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.editor-preview__math {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  white-space: nowrap;
+}
+
+.editor-preview__media-figure {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.editor-preview__media-figure[data-layout='wide'] {
+  inline-size: 100%;
+}
+
+.editor-preview__media-figure img {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  border-radius: 0.5rem;
+}
+
+.editor-preview__media-figure figcaption {
+  color: color-mix(in srgb, CanvasText 72%, Canvas);
+  font-size: 0.9em;
+}
+
+.editor-preview__missing-media,
+.editor-preview__unsupported {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px dashed color-mix(in srgb, currentColor 45%, transparent);
+  border-radius: 0.5rem;
+  color: CanvasText;
+  background: color-mix(in srgb, Canvas 92%, CanvasText);
+  white-space: pre-wrap;
+}
+
+.media-figure-placeholder {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  align-items: baseline;
+  padding: 0.75rem 1rem;
+  border: 1px dashed color-mix(in srgb, currentColor 45%, transparent);
+  border-radius: 0.5rem;
+  color: CanvasText;
+  background: Canvas;
+}
+
+.media-figure-placeholder__label {
+  font-weight: 650;
+}
+
+.media-figure-placeholder__media,
+.media-figure-placeholder__alt,
+.media-figure-placeholder__caption {
+  color: color-mix(in srgb, CanvasText 76%, Canvas);
+}
+
+.media-figure-placeholder__caption {
+  flex-basis: 100%;
+  font-size: 0.9em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media-figure-placeholder {
+    scroll-behavior: auto;
+  }
+}

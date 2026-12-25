@@ -1,0 +1,37 @@
+{
+  "name": "blog-editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "demo": "pnpm build:demo && vite preview --config demo/vite.config.mjs",
+    "build:demo": "vite build --config demo/vite.config.mjs",
+    "test": "node --test server/*.test.mjs",
+    "check:blog": "node scripts/check-blog.mjs",
+    "test:login": "node scripts/check-login.mjs",
+    "test:demo": "node demo/check.mjs",
+    "start": "node server/start.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.8",
+    "@fontsource-variable/noto-sans-sc": "5.2.10",
+    "@iconify-json/lucide": "1.2.116",
+    "@mdx-js/mdx": "3.1.1",
+    "canonicalize": "4.0.0",
+    "katex": "0.17.0",
+    "remark-math": "6.0.0",
+    "remark-gfm": "4.0.1",
+    "yaml": "2.9.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "typescript": "7.0.2",
+    "vite": "8.1.5"
+  }
+}

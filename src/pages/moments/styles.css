@@ -1,0 +1,12 @@
+@import '../content-management.css';
+
+.moment-management__status,
+.moment-warning,
+.moment-list__empty {
+  margin: 0;
+  padding: 0.875rem 1rem;
+  border-radius: 0.875rem;
+  background: transparent;
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+}

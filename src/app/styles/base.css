@@ -1,0 +1,100 @@
+@import '@fontsource-variable/manrope/index.css';
+@import '@fontsource-variable/noto-sans-sc/index.css';
+@import './tokens.css';
+
+* { box-sizing: border-box; }
+
+html { background: var(--canvas); color: var(--text); font-family: var(--font-sans); }
+
+body { margin: 0; min-width: 20rem; }
+
+html[data-page-transition='entering'] .admin-shell-main {
+  animation: admin-page-enter 180ms cubic-bezier(.2, .75, .25, 1) both;
+}
+
+html[data-page-transition='leaving'] .admin-shell-main {
+  opacity: .7;
+  transform: translateY(3px);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+@keyframes admin-page-enter {
+  from { opacity: .45; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+a { color: var(--accent); }
+
+button,
+input,
+select,
+textarea { font: inherit; }
+
+:where(button, input:not([type='checkbox']):not([type='radio']), select, textarea) {
+  border-radius: var(--radius-control);
+}
+
+input,
+select,
+textarea {
+  background-color: var(--surface-raised);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+input::placeholder,
+textarea::placeholder { color: var(--text-muted); opacity: .82; }
+
+select option { background: var(--surface-raised); color: var(--text); }
+
+button,
+input[type='button'],
+input[type='submit'],
+a.primary-link,
+a.primary,
+.copy-id { min-height: 2.75rem; }
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
+
+[role='alert']:empty,
+[role='status']:empty { min-height: 1px; }
+
+.visually-hidden {
+  block-size: 1px;
+  clip-path: inset(50%);
+  inline-size: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.admin-editor-fixture { display: grid; grid-template-columns: 16rem minmax(0, 1fr); min-height: 100vh; }
+
+[data-admin-sidebar] { background: var(--surface); border-inline-end: 1px solid var(--border); padding: var(--space-6); }
+
+.admin-editor-workspace { min-width: 0; padding: var(--space-6); }
+
+#nc-root {
+  height: calc(100vh - (var(--space-6) * 2));
+  inset: auto !important;
+  isolation: isolate;
+  max-width: 100%;
+  min-width: 0;
+  overflow: auto;
+  position: relative !important;
+  width: 100%;
+}

@@ -1,0 +1,28 @@
+.commit-status-card {
+  background: var(--surface-subtle, var(--surface));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: var(--space-2);
+  min-width: min(100%, 19rem);
+  padding: var(--space-3);
+}
+
+.commit-status-card p { margin: 0; }
+.commit-status-card__commit,
+.commit-status-card__state { color: var(--text-muted); overflow-wrap: anywhere; }
+.commit-status-card__commit span { color: var(--text); font-weight: 700; }
+.commit-status-card__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.commit-status-card__actions a {
+  align-items: center;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm, var(--radius-md));
+  color: var(--accent);
+  display: inline-flex;
+  font-weight: 700;
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  text-decoration: none;
+}
+
+.commit-status-card__actions a:last-child { background: var(--accent); color: var(--on-accent); }

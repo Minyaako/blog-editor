@@ -1,0 +1,9 @@
+.editor-markdown-toolbar { align-items: flex-start; align-self: start; display: flex; flex-wrap: wrap; gap: .5rem; min-width: 0; }
+.editor-markdown-toolbar button { background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-control); color: inherit; cursor: pointer; font: inherit; block-size: 2.75rem; min-height: 2.75rem; min-width: 2.75rem; padding: 0 .9rem; }
+.editor-markdown-toolbar button:disabled { cursor: not-allowed; opacity: .55; }
+.editor-markdown-toolbar__more { flex: 0 1 auto; min-width: 0; }
+.editor-markdown-toolbar__more[open] { flex-basis: 100%; }
+.editor-markdown-toolbar__more summary { align-content: center; border: 1px solid var(--border); border-radius: var(--radius-control); cursor: pointer; min-height: 2.75rem; padding: .5rem .8rem; width: fit-content; }
+.editor-markdown-toolbar__more-controls { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem; }
+.editor-markdown-toolbar :is(button, summary):focus-visible { outline: var(--focus-ring); outline-offset: 2px; }
+.editor-markdown-toolbar__help { color: var(--text-muted); font-size: .8rem; margin: 0; max-width: 60rem; overflow-wrap: anywhere; }

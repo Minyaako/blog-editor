@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>登录 · Blog Editor</title>
+<link rel="stylesheet" href="/login/style.css">
+<main>
+  <div class="brand"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 25 8 14 23 3 29 9 18 24 5 27ZM6 26 17 15M17 7 25 15"/><circle cx="17" cy="15" r="2"/></svg>Blog Editor</div>
+  <h1>回到写作台</h1>
+  <p>站点所有者通过 GitHub 登录。其他账号登录后将进入本地体验版。</p>
+  <button id="signin" disabled>站点所有者使用 GitHub 登录</button>
+  <small>登录授权可能涵盖全部私有仓库和个人资料。仅体验编辑器时，无需授权。</small>
+  <form action="/session/logout" method="post" hidden><button>退出当前账号</button></form>
+  <div id="message" role="status"></div>
+  <section><h2>先试写一篇</h2>
+  <p>写文章、发动态，看看它们在示例博客里的样子。内容只保存在当前浏览器。</p>
+  <a id="demo">免登录体验编辑器 →</a></section>
+</main>
+<script type="module" src="/login/client.js"></script>
+</html>
